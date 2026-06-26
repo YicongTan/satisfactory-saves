@@ -1,0 +1,10 @@
+Phase 3 Space Elevator Blueprint - direct download links
+
+SBP:
+https://satisfactory-calculator.com/en/blueprints/index/download/id/3169/name/Space%2Belevator%2Bupgrade%2B3%2B-%2BVersatile%2BFramework%2C%2BModular%2BEngine%2C%2BAdaptive%2BControl%2BUnit%2Bv1.0
+
+SBP Config:
+https://satisfactory-calculator.com/en/blueprints/index/download-cfg/id/3169/name/Space%2Belevator%2Bupgrade%2B3%2B-%2BVersatile%2BFramework%2C%2BModular%2BEngine%2C%2BAdaptive%2BControl%2BUnit%2Bv1.0
+
+Put both files into:
+%LOCALAPPDATA%\FactoryGame\Saved\SaveGames\blueprints\YOUR_SESSION_NAME
